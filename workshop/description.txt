@@ -1,6 +1,11 @@
 [b]Send another army to fight a quest battle while your legendary lord holds the front.[/b]
 
-Select a lord on the campaign map, open Objectives and choose a quest battle. Check the name on the Teleport button before you click. Hover over the button to see the full name and teleport cost.
+[h2]How to use[/h2]
+[olist]
+[*]On the campaign map, select the lord you want to send.
+[*]Open [b]Objectives[/b] and choose a quest battle.
+[*]Hover over [b]Teleport[/b] to check the lord’s name and the cost, then click the button to send the army.
+[/olist]
 
 The original lord keeps the quest and its rewards. Teleport costs stay the same. Dialogue and cutscenes may still feature the original lord.
 
