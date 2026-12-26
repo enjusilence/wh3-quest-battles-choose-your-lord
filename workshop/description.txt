@@ -1,0 +1,19 @@
+[b]Send another army to fight a quest battle while your legendary lord holds the front.[/b]
+
+Select a lord on the campaign map, open Objectives and choose a quest battle. Check the name on the Teleport button before you click. Hover over the button to see the full name and teleport cost.
+
+The original lord keeps the quest and its rewards. Teleport costs stay the same. Dialogue and cutscenes may still feature the original lord.
+
+[h2]Compatibility[/h2]
+Single-player campaigns only. The mod covers 303 mission records in WARHAMMER III 9.0.6. It works without MCT. Other mods that edit the same missions may conflict.
+
+Quests without a teleport option stay unchanged.
+
+[h2]Quests without lord selection[/h2]
+[list]
+[*]Malakai Makaisson — The Skaven Scheme (both campaigns)
+[*]Throt the Unclean — The Ultimate Harvest
+[*]Thanquol — The Long-Denied Triumph
+[*]Champions of Chaos — The Altar of Battle (Azazel, Festus, Valkia and Vilitch)
+[*]Prologue — Runes, Raid and Reach
+[/list]
