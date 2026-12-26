@@ -4,7 +4,7 @@
 [olist]
 [*]On the campaign map, select the lord you want to send.
 [*]Open [b]Objectives[/b] and choose a quest battle.
-[*]Hover over [b]Teleport[/b] to check the lord’s name and the cost, then click the button to send the army.
+[*]Check the lord’s name on the [b]Teleport[/b] button, then click it to send the army.
 [/olist]
 
 The original lord keeps the quest and its rewards. Teleport costs stay the same. Dialogue and cutscenes may still feature the original lord.
